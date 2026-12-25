@@ -1,0 +1,30 @@
+{
+  "name": "psn-mcp",
+  "version": "0.1.0",
+  "description": "Read-only PlayStation Network MCP server with a local browser sign-in",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "psn-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "psn-api": "^2.18.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
